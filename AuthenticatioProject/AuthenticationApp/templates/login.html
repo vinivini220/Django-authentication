@@ -1,0 +1,17 @@
+<h2>Login</h2>
+
+{% if error%}
+<p style="color: red;">{{error}}</p>
+
+{% endif %}
+
+<form action="" method="post">
+    {%csrf_token%}
+
+    UserName:<input type="text" name="username"><br><br>
+
+    Password:<input type="password" name="password"><br><br>
+    <button type="submit">LOGIN</button>
+</form>
+
+<a href="{% url 'signup' %}">Signup</a>

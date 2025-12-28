@@ -1,0 +1,18 @@
+<h1>Home Page</h1>
+
+
+{% if user.is_authenticated %}
+
+<p>Hello {{user.username}}</p>
+
+<a href="{% url 'dashboard' %}">Dashboard</a>
+
+<a href="{% url 'logout' %}">logout</a>
+
+{% else %}
+
+<a href="{% url 'login' %}">Login</a>
+
+<a href="{% url 'signup' %}">Signup</a>
+
+{% endif %}
